@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>تسجيل الدخول</title>
+</head>
+<body style="font-family:Arial;display:flex;justify-content:center;align-items:center;height:100vh;background:#1e293b;color:#fff;">
+  <form id="login" style="background:#2d3748;padding:20px;border-radius:12px;text-align:center;">
+    <h2>تسجيل الدخول</h2>
+    <input id="user" type="text" placeholder="اسم المستخدم" style="display:block;margin:10px auto;padding:8px;border-radius:6px;border:none;"><br>
+    <input id="pass" type="password" placeholder="كلمة المرور" style="display:block;margin:10px auto;padding:8px;border-radius:6px;border:none;"><br>
+    <button type="submit" style="padding:10px 20px;border:none;border-radius:6px;background:#22d3ee;color:#000;font-weight:bold;cursor:pointer;">دخول</button>
+    <p id="error" style="color:#f87171;display:none;">❌ خطأ في اسم المستخدم أو كلمة المرور</p>
+  </form>
+
+  <script>
+    document.getElementById("login").addEventListener("submit", function(e){
+      e.preventDefault();
+      const u = document.getElementById("user").value.trim();
+      const p = document.getElementById("pass").value.trim();
+      if(u==="smailbet" && p==="smailbet1909"){
+        this.action = "https://smile-bet.atwebpages.com/ADMIN.PHP";
+        this.method = "post";
+        this.submit();
+      } else {
+        document.getElementById("error").style.display="block";
+      }
+    });
+  </script>
+</body>
+</html>
